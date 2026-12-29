@@ -1,0 +1,149 @@
+:root{ /*root geldt voor heel de pagina*/
+  --wit: #ffffff;
+  --goudgeel: #ffd166;
+  --donkerblauwgroen: #0f3d44;
+  --bijnazwart: #14292d;
+  --beige: #faf5ea;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    margin: 0;
+    font-family: "figtree", sans-serif;
+}
+
+header{
+    background-color: var(--donkerblauwgroen);
+    color: var(--wit);
+    padding: 50px;
+}
+
+nav{
+    display: flex;
+    gap: 30px;
+}
+
+nav a{
+    color: var(--wit);
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible{
+    color: var(--goudgeel);
+}
+
+section{
+    padding: 50px;
+}
+
+footer{
+    background-color: var(--donkerblauwgroen);
+    color: var(--wit);
+    padding: 50px;
+}
+
+h1, h2, h3{
+    font-family: "Outfit", sans-serif;
+}
+
+.vakken{
+    display: flex;
+    gap: 30px;
+}
+
+.vakken article{
+    flex: 1;  
+    background-color: var(--wit);
+    padding: 30px;
+    border-radius: 12px;
+}
+
+#mijn-aanbod{
+    background-color: var(--goudgeel);
+}
+
+#mijn-werk{
+    background-color: var(--beige);
+}
+
+#over-mij{
+    background-color: var(--beige);
+}
+
+img{
+    width: 100%;
+}
+
+.knop{
+    background-color: var(--goudgeel);
+    color: var(--bijnazwart);
+    text-decoration: none;
+    padding: 14px 26px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+
+.knop:hover,
+.knop:focus-visible{
+    background-color: var(--donkerblauwgroen);
+    color: var(--wit);
+}
+
+p,
+li{
+    max-width: 700px;
+}
+
+#menuknop{
+    display: none;
+    border: none;
+    font: inherit;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+#menuknop:hover,
+#menuknop:focus-visible{
+    background-color: var(--wit);
+    color: var(--bijnazwart);
+}
+
+#reactie{
+    background-color: var(--donkerblauwgroen);
+    color: var(--wit);
+    text-align: center;
+}
+
+#reactie blockquote{
+    margin: 0;
+    font-size: 20px;
+}
+
+#reactie p{
+    margin: 20px auto;
+}
+
+@media (max-width: 700px){
+    .vakken{
+        flex-direction: column;
+    }
+
+    header nav{
+        display: none;
+        flex-wrap: wrap;
+    }
+
+    header nav.open{
+        display: flex;
+    }
+
+    #menuknop{
+        display: inline-block;
+    }
+}
